@@ -8,9 +8,7 @@ A responsive React and Express application for reporting lost or found items, su
 - Submit ownership claims with private evidence for administrator review.
 - Review claims and track item handovers as an administrator.
 - Register and sign in with JWT authentication.
-- View the project team from the login screen:
-  Mawejje Alesha, Osire Samuel, Nangiro Apollo, Okumu Oscar Ebiru,
-  Mulungi Favour Priscilla, and Nimusima Cuthbert.
+  
 
 ## Project structure
 
